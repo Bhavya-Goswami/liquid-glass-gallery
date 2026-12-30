@@ -1,0 +1,15 @@
+<resources>
+    <!-- Photos are the backdrop for the glass, so the window itself is just
+         a dark base colour; both activities draw edge-to-edge over it.
+         The parent MUST be a MaterialComponents theme: LiquidGlassDialogBuilder
+         extends MaterialAlertDialogBuilder, which throws under an AppCompat
+         theme (that crashed the About tab). It also gives correct sans fonts. -->
+    <style name="Theme.LiquidGallery" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#101018</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/roboto_regular</item>
+        <item name="fontFamily">@font/roboto_regular</item>
+    </style>
+</resources>

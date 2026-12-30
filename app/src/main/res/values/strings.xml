@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Liquid Gallery</string>
+    <string name="search_hint">Search photos…</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_about">About</string>
+    <string name="cat_all">All</string>
+    <string name="cat_nature">Nature</string>
+    <string name="cat_city">City</string>
+    <string name="cat_ocean">Ocean</string>
+    <string name="cat_abstract">Abstract</string>
+    <string name="empty_message">No photos match your search.</string>
+    <string name="empty_favorites">No favorites yet.\nTap the heart on a photo to save it here.</string>
+    <string name="about_title">Liquid Gallery</string>
+    <string name="about_body">A photo gallery built with Liquid Glass for Android — real SDF refraction, chromatic dispersion and sensor-driven specular highlights in plain Android Views (no Compose).\n\nEvery glass surface here — the search pill, filter chips, tab bar, buttons and this dialog — refracts whatever is behind it. Scroll the grid and watch the edges bend.</string>
+    <string name="btn_favorite">Favorite</string>
+    <string name="btn_favorited">Favorited</string>
+    <string name="btn_share">Share</string>
+    <string name="toast_shared">Photo shared (demo)</string>
+    <string name="toast_favorite_added">Added to Favorites</string>
+    <string name="toast_favorite_removed">Removed from Favorites</string>
+    <string name="clear_search">Clear search</string>
+</resources>
